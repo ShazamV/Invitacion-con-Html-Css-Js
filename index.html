@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XV Años — Santi & Sara</title>
+    <meta name="description" content="Invitación a los 15 años de Santi y Sara">
+    <meta property="og:title" content="🎉 Estás Invitado — XV Años de Santi & Sara">
+    <meta property="og:description" content="Acompáñanos a celebrar nuestros 15 años. ¡Te esperamos con mucho cariño!">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="WhatsApp Image 2026-06-13 at 6.53.20 PM.jpeg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="global-bg"></div>
+    <div class="global-overlay"></div>
+    <canvas id="bg3d"></canvas>
+
+    <!-- Envelope Screen -->
+    <section id="envelope" class="envelope-screen">
+        <div class="envelope-wrap">
+            <div class="envelope-card" id="envelopeCard">
+                <div class="envelope-front">
+                    <!-- 3D Sunflower -->
+                    <div class="sunflower" id="sunflower">
+                        <div class="sf-petals-outer">
+                            <div class="sf-petal" style="--i:0"></div>
+                            <div class="sf-petal" style="--i:1"></div>
+                            <div class="sf-petal" style="--i:2"></div>
+                            <div class="sf-petal" style="--i:3"></div>
+                            <div class="sf-petal" style="--i:4"></div>
+                            <div class="sf-petal" style="--i:5"></div>
+                            <div class="sf-petal" style="--i:6"></div>
+                            <div class="sf-petal" style="--i:7"></div>
+                            <div class="sf-petal" style="--i:8"></div>
+                            <div class="sf-petal" style="--i:9"></div>
+                            <div class="sf-petal" style="--i:10"></div>
+                            <div class="sf-petal" style="--i:11"></div>
+                        </div>
+                        <div class="sf-petals-inner">
+                            <div class="sf-petal sm" style="--i:0"></div>
+                            <div class="sf-petal sm" style="--i:1"></div>
+                            <div class="sf-petal sm" style="--i:2"></div>
+                            <div class="sf-petal sm" style="--i:3"></div>
+                            <div class="sf-petal sm" style="--i:4"></div>
+                            <div class="sf-petal sm" style="--i:5"></div>
+                            <div class="sf-petal sm" style="--i:6"></div>
+                            <div class="sf-petal sm" style="--i:7"></div>
+                            <div class="sf-petal sm" style="--i:8"></div>
+                            <div class="sf-petal sm" style="--i:9"></div>
+                            <div class="sf-petal sm" style="--i:10"></div>
+                            <div class="sf-petal sm" style="--i:11"></div>
+                        </div>
+                        <div class="sf-center">
+                            <span class="sf-text">XV</span>
+                            <div class="sf-seeds"></div>
+                        </div>
+                    </div>
+                    <p class="envelope-label">Santi & Sara</p>
+                    <p class="envelope-hint">Toca el girasol para abrir</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Audio Element -->
+    <audio id="bg-audio" loop preload="auto">
+        <source src="Perfect.mpeg" type="audio/mpeg">
+    </audio>
+
+    <!-- Music Button -->
+    <button id="musicBtn" class="music-btn hide" aria-label="Música">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/>
+        </svg>
+        <span class="pulse-ring"></span>
+    </button>
+
+    <!-- Main Invitation -->
+    <main id="invitation" class="invitation hide">
+
+        <!-- Hero -->
+        <section class="sec hero" id="hero">
+            <div class="corner tl"></div><div class="corner tr"></div>
+            <div class="corner bl"></div><div class="corner br"></div>
+            <div class="hero-inner" data-anim="up">
+                <div class="hero-sf-mini">🌻</div>
+                <p class="pre-title">Estás cordialmente invitado/a</p>
+                <h1 class="main-title">
+                    <span class="name" data-anim="up" data-delay="200">Santi</span>
+                    <span class="amp">&</span>
+                    <span class="name" data-anim="up" data-delay="400">Sara</span>
+                </h1>
+                <div class="xv-badge">
+                    <div class="line"></div>
+                    <span>XV AÑOS</span>
+                    <div class="line"></div>
+                </div>
+            </div>
+            <div class="scroll-cue" data-anim="fade">
+                <span>Desliza</span>
+                <div class="chevron"></div>
+            </div>
+        </section>
+
+        <!-- Photo -->
+        <section class="sec photo-sec" id="photo">
+            <div class="container" data-anim="up">
+                <div class="photo-frame">
+                    <img src="WhatsApp Image 2026-06-13 at 6.53.20 PM.jpeg" alt="Santi y Sara" class="photo-img">
+                </div>
+                <p class="photo-caption">Santi & Sara</p>
+            </div>
+        </section>
+
+        <!-- Message -->
+        <section class="sec msg-sec" id="message">
+            <div class="container" data-anim="up">
+                <div class="divider"><span>🌻</span></div>
+                <h2 class="sec-title">Un momento especial</h2>
+                <p class="msg">Bajo la bendición de Dios y junto a nuestros amados padres y hermano,<br>
+                tenemos el agrado de invitarte a celebrar con nosotros<br>
+                una fecha que marcará nuestras vidas para siempre.</p>
+                <p class="msg accent">Acompáñanos a compartir la emoción de nuestros<br>
+                <strong>quince años</strong> y a celebrar el inicio de esta hermosa etapa.</p>
+                <div class="divider"><span>🌻</span></div>
+            </div>
+        </section>
+
+        <!-- Countdown -->
+        <section class="sec countdown-sec" id="countdown">
+            <div class="container" data-anim="up">
+                <h2 class="sec-title light">Cuenta Regresiva</h2>
+                <div class="cd-grid">
+                    <div class="cd-card">
+                        <div class="cd-flip"><span id="days">00</span></div>
+                        <p class="cd-label">Días</p>
+                    </div>
+                    <div class="cd-sep">:</div>
+                    <div class="cd-card">
+                        <div class="cd-flip"><span id="hours">00</span></div>
+                        <p class="cd-label">Horas</p>
+                    </div>
+                    <div class="cd-sep">:</div>
+                    <div class="cd-card">
+                        <div class="cd-flip"><span id="minutes">00</span></div>
+                        <p class="cd-label">Minutos</p>
+                    </div>
+                    <div class="cd-sep">:</div>
+                    <div class="cd-card">
+                        <div class="cd-flip"><span id="seconds">00</span></div>
+                        <p class="cd-label">Segundos</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Details -->
+        <section class="sec details-sec" id="details">
+            <div class="container" data-anim="up">
+                <h2 class="sec-title">Detalles del Evento</h2>
+                <div class="cards-row">
+                    <div class="ev-card glass date-card" data-anim="left">
+                        <span class="ev-month">Junio</span>
+                        <span class="ev-day">24</span>
+                        <span class="ev-year">2026</span>
+                        <span class="ev-weekday">Miércoles</span>
+                    </div>
+                    <div class="ev-card glass" data-anim="up">
+                        <div class="ev-icon">🏊‍♂️</div>
+                        <h3>Recepción / Piscina</h3>
+                        <p class="ev-place">Bunker Pool</p>
+                        <p class="ev-addr">Kilometro 5, al lado del club sucre</p>
+                        <p style="font-size: 0.9rem; opacity: 0.8; margin-bottom: 1rem; margin-top: 0.5rem; line-height: 1.4;">Piscina disponible para los muchachos que deseen llegar más temprano.</p>
+                        <span class="ev-time">🕜 1:30 PM</span>
+                    </div>
+                    <div class="ev-card glass" data-anim="right">
+                        <div class="ev-icon">⛪</div>
+                        <h3>Ceremonia</h3>
+                        <p class="ev-place">Bunker Pool</p>
+                        <p class="ev-addr">Kilometro 5, al lado del club sucre</p>
+                        <span class="ev-time">🕔 5:00 PM</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dress Code -->
+        <section class="sec dress-sec" id="dresscode">
+            <div class="container" data-anim="up">
+                <h2 class="sec-title">Código de Vestimenta</h2>
+                <p class="dress-label">Elegante / Formal</p>
+                <p class="palette-note" style="margin-bottom: 1.5rem; font-size: 1.1rem; text-transform: none; opacity: 0.8;">Nos reservamos los siguientes colores:</p>
+                <div class="palette">
+                    <div class="swatch" style="--c:#daa520" title="Dorado"></div>
+                    <div class="swatch" style="--c:#f5f5dc" title="Beige"></div>
+                    <div class="swatch" style="--c:#add8e6" title="Azul Claro"></div>
+                    <div class="swatch" style="--c:#fdfd96" title="Amarillo Pastel"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gifts / Lluvia de Sobres -->
+        <section class="sec gift-sec" id="gifts">
+            <div class="container" data-anim="up">
+                <div class="gift-card glass-3d">
+                    <div class="gift-icon">✉️</div>
+                    <h2 class="text-3d">Lluvia de Sobres</h2>
+            </div>
+        </section>
+
+        <!-- RSVP -->
+        <section class="sec rsvp-sec" id="rsvp">
+            <div class="container" data-anim="up">
+                <h2 class="sec-title light">Confirma tu Asistencia</h2>
+                <p class="rsvp-msg">Tu presencia es el mejor regalo que podemos recibir.</p>
+                <a href="https://wa.me/584247033314?text=¡Hola!%20Confirmo%20mi%20asistencia%20🎉"
+                   class="wa-btn" target="_blank" rel="noopener">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                    </svg>
+                    Confirmar por WhatsApp
+                </a>
+                <p class="sign">Con cariño,</p>
+                <p class="sign-names">Santi & Sara</p>
+            </div>
+        </section>
+
+        <footer class="foot">
+            <div class="foot-line"></div>
+            <p>Con amor, Santi & Sara · 2026</p>
+        </footer>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
